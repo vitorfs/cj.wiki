@@ -17,7 +17,7 @@ gpg --detach-sign -a dist/cj-x.x.x.tar.gz
 Upload the new distribution using `twine`:
 
 ```
-twine upload dist/cj-x.x.x.tar.gz cj-x.x.x.tar.gz.asc
+twine upload dist/cj-x.x.x.tar.gz dist/cj-x.x.x.tar.gz.asc
 ```
 
 ## Resources
